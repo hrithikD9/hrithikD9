@@ -23,7 +23,7 @@
   <circle class="pulse" cx="884" cy="32" r="5" fill="#111"/>
   <text x="920" y="37" text-anchor="middle" font-size="13" fill="#111">LIVE</text>
 
-  <text x="40" y="92" font-size="17" fill="#111"><tspan fill="#E0457B">➜</tspan> <tspan fill="#1A8FA8">~</tspan> gh repo list hrithikD9 --sort pushed --limit 5</text>
+  <text x="40" y="92" font-size="17" fill="#111"><tspan fill="#E0457B">➜</tspan> <tspan fill="#1A8FA8">~</tspan> gh repo list hrithikD9 --pinned</text>
 
   <g class="ln" style="animation-delay:.15s">
     <rect x="45" y="117" width="97" height="34" fill="#111"/><rect x="40" y="112" width="97" height="34" fill="#FFDE59" stroke="#111" stroke-width="3"/><text x="88.5" y="134" text-anchor="middle" font-size="14" fill="#111">26 REPOS</text>
@@ -37,57 +37,57 @@
     <rect x="40" y="186" width="898" height="66" fill="#FFFFFF" stroke="#111" stroke-width="4"/>
     <rect x="40" y="186" width="62" height="66" fill="#FFDE59" stroke="#111" stroke-width="4"/>
     <text x="71" y="227" text-anchor="middle" font-size="20" fill="#111">01</text>
-    <text x="122" y="215" font-size="20" fill="#111">FIFA-IQ</text>
+    <text x="122" y="215" font-size="20" fill="#111">React-fifteen-design-pattern</text>
     <text x="122" y="239" font-size="14" fill="#8A877E">No description yet</text>
     <rect x="765" y="199" width="47" height="26" fill="#111"/><rect x="761" y="195" width="47" height="26" fill="#FFFDF5" stroke="#111" stroke-width="3"/><text x="784.5" y="213" text-anchor="middle" font-size="13" fill="#111">★ 0</text>
     <rect x="824" y="199" width="104" height="26" fill="#111"/><rect x="820" y="195" width="104" height="26" fill="#111" stroke="#111" stroke-width="3"/><text x="872" y="213" text-anchor="middle" font-size="13" fill="#FFDE59">JavaScript</text>
-    <text x="924" y="242" text-anchor="end" font-size="13" fill="#5A5850">updated 18m ago</text>
+    <text x="924" y="242" text-anchor="end" font-size="13" fill="#5A5850">updated 8mo ago</text>
   </g>
   <g class="ln" style="animation-delay:0.45s">
     <rect x="46" y="274" width="898" height="66" fill="#111"/>
     <rect x="40" y="268" width="898" height="66" fill="#FFFFFF" stroke="#111" stroke-width="4"/>
     <rect x="40" y="268" width="62" height="66" fill="#7BDFF2" stroke="#111" stroke-width="4"/>
     <text x="71" y="309" text-anchor="middle" font-size="20" fill="#111">02</text>
-    <text x="122" y="297" font-size="20" fill="#111">Eventura</text>
+    <text x="122" y="297" font-size="20" fill="#111">occMeritTrack</text>
     <text x="122" y="321" font-size="14" fill="#8A877E">No description yet</text>
     <rect x="765" y="281" width="47" height="26" fill="#111"/><rect x="761" y="277" width="47" height="26" fill="#FFFDF5" stroke="#111" stroke-width="3"/><text x="784.5" y="295" text-anchor="middle" font-size="13" fill="#111">★ 0</text>
     <rect x="824" y="281" width="104" height="26" fill="#111"/><rect x="820" y="277" width="104" height="26" fill="#111" stroke="#111" stroke-width="3"/><text x="872" y="295" text-anchor="middle" font-size="13" fill="#7BDFF2">JavaScript</text>
-    <text x="924" y="324" text-anchor="end" font-size="13" fill="#5A5850">updated 1w ago</text>
+    <text x="924" y="324" text-anchor="end" font-size="13" fill="#5A5850">updated 9mo ago</text>
   </g>
   <g class="ln" style="animation-delay:0.60s">
     <rect x="46" y="356" width="898" height="66" fill="#111"/>
     <rect x="40" y="350" width="898" height="66" fill="#FFFFFF" stroke="#111" stroke-width="4"/>
     <rect x="40" y="350" width="62" height="66" fill="#FF8FAB" stroke="#111" stroke-width="4"/>
     <text x="71" y="391" text-anchor="middle" font-size="20" fill="#111">03</text>
-    <text x="122" y="379" font-size="20" fill="#111">Compiler-Lab-Work</text>
+    <text x="122" y="379" font-size="20" fill="#111">LearningJS</text>
     <text x="122" y="403" font-size="14" fill="#8A877E">No description yet</text>
-    <rect x="822" y="363" width="47" height="26" fill="#111"/><rect x="818" y="359" width="47" height="26" fill="#FFFDF5" stroke="#111" stroke-width="3"/><text x="841.5" y="377" text-anchor="middle" font-size="13" fill="#111">★ 1</text>
-    <rect x="881" y="363" width="47" height="26" fill="#111"/><rect x="877" y="359" width="47" height="26" fill="#111" stroke="#111" stroke-width="3"/><text x="900.5" y="377" text-anchor="middle" font-size="13" fill="#FF8FAB">Lex</text>
-    <text x="924" y="406" text-anchor="end" font-size="13" fill="#5A5850">updated 2w ago</text>
+    <rect x="765" y="363" width="47" height="26" fill="#111"/><rect x="761" y="359" width="47" height="26" fill="#FFFDF5" stroke="#111" stroke-width="3"/><text x="784.5" y="377" text-anchor="middle" font-size="13" fill="#111">★ 0</text>
+    <rect x="824" y="363" width="104" height="26" fill="#111"/><rect x="820" y="359" width="104" height="26" fill="#111" stroke="#111" stroke-width="3"/><text x="872" y="377" text-anchor="middle" font-size="13" fill="#FF8FAB">JavaScript</text>
+    <text x="924" y="406" text-anchor="end" font-size="13" fill="#5A5850">updated 10mo ago</text>
   </g>
   <g class="ln" style="animation-delay:0.75s">
     <rect x="46" y="438" width="898" height="66" fill="#111"/>
     <rect x="40" y="432" width="898" height="66" fill="#FFFFFF" stroke="#111" stroke-width="4"/>
     <rect x="40" y="432" width="62" height="66" fill="#FFDE59" stroke="#111" stroke-width="4"/>
     <text x="71" y="473" text-anchor="middle" font-size="20" fill="#111">04</text>
-    <text x="122" y="461" font-size="20" fill="#111">Computer-Graphics</text>
+    <text x="122" y="461" font-size="20" fill="#111">SecureScribe-desktopApp</text>
     <text x="122" y="485" font-size="14" fill="#8A877E">No description yet</text>
-    <rect x="822" y="445" width="47" height="26" fill="#111"/><rect x="818" y="441" width="47" height="26" fill="#FFFDF5" stroke="#111" stroke-width="3"/><text x="841.5" y="459" text-anchor="middle" font-size="13" fill="#111">★ 0</text>
-    <rect x="881" y="445" width="47" height="26" fill="#111"/><rect x="877" y="441" width="47" height="26" fill="#111" stroke="#111" stroke-width="3"/><text x="900.5" y="459" text-anchor="middle" font-size="13" fill="#FFDE59">C++</text>
-    <text x="924" y="488" text-anchor="end" font-size="13" fill="#5A5850">updated 2w ago</text>
+    <rect x="814" y="445" width="47" height="26" fill="#111"/><rect x="810" y="441" width="47" height="26" fill="#FFFDF5" stroke="#111" stroke-width="3"/><text x="833.5" y="459" text-anchor="middle" font-size="13" fill="#111">★ 0</text>
+    <rect x="873" y="445" width="55" height="26" fill="#111"/><rect x="869" y="441" width="55" height="26" fill="#111" stroke="#111" stroke-width="3"/><text x="896.5" y="459" text-anchor="middle" font-size="13" fill="#FFDE59">Java</text>
+    <text x="924" y="488" text-anchor="end" font-size="13" fill="#5A5850">updated 2y ago</text>
   </g>
   <g class="ln" style="animation-delay:0.90s">
     <rect x="46" y="520" width="898" height="66" fill="#111"/>
     <rect x="40" y="514" width="898" height="66" fill="#FFFFFF" stroke="#111" stroke-width="4"/>
     <rect x="40" y="514" width="62" height="66" fill="#7BDFF2" stroke="#111" stroke-width="4"/>
     <text x="71" y="555" text-anchor="middle" font-size="20" fill="#111">05</text>
-    <text x="122" y="543" font-size="20" fill="#111">CipherSuite</text>
+    <text x="122" y="543" font-size="20" fill="#111">Eventura</text>
     <text x="122" y="567" font-size="14" fill="#8A877E">No description yet</text>
-    <rect x="822" y="527" width="47" height="26" fill="#111"/><rect x="818" y="523" width="47" height="26" fill="#FFFDF5" stroke="#111" stroke-width="3"/><text x="841.5" y="541" text-anchor="middle" font-size="13" fill="#111">★ 0</text>
-    <rect x="881" y="527" width="47" height="26" fill="#111"/><rect x="877" y="523" width="47" height="26" fill="#111" stroke="#111" stroke-width="3"/><text x="900.5" y="541" text-anchor="middle" font-size="13" fill="#7BDFF2">C++</text>
-    <text x="924" y="570" text-anchor="end" font-size="13" fill="#5A5850">updated 4mo ago</text>
+    <rect x="765" y="527" width="47" height="26" fill="#111"/><rect x="761" y="523" width="47" height="26" fill="#FFFDF5" stroke="#111" stroke-width="3"/><text x="784.5" y="541" text-anchor="middle" font-size="13" fill="#111">★ 0</text>
+    <rect x="824" y="527" width="104" height="26" fill="#111"/><rect x="820" y="523" width="104" height="26" fill="#111" stroke="#111" stroke-width="3"/><text x="872" y="541" text-anchor="middle" font-size="13" fill="#7BDFF2">JavaScript</text>
+    <text x="924" y="570" text-anchor="end" font-size="13" fill="#5A5850">updated 1w ago</text>
   </g>
 
-  <text x="40" y="610" font-size="13" fill="#5A5850">synced 2026-12-05 07:05 UTC · auto-refreshes every 12h</text>
+  <text x="40" y="610" font-size="13" fill="#5A5850">synced 2026-12-05 07:18 UTC · auto-refreshes every 12h</text>
   <text x="924" y="610" text-anchor="end" font-size="17" fill="#111">➜ <tspan class="blink">█</tspan></text>
 </svg>
