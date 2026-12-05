@@ -1,0 +1,50 @@
+name: Update Profile (snake + top work)
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"  # every 12 hours
+  workflow_dispatch:         # manual run from the Actions tab
+  push:
+    branches:
+      - main
+
+concurrency:
+  group: update-profile
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate snake.svg
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: hrithikD9
+          outputs: |
+            dist/snake.svg?color_snake=111111&color_dots=FFFDF5,FFDE59,7BDFF2,FF8FAB,111111
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Generate top-work.svg from live GitHub data
+        run: node .github/scripts/top-work.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit and push changes
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dist/snake.svg assets/top-work.svg
+          git commit -m "chore: refresh snake + top work [skip ci]" || { echo "No changes to commit"; exit 0; }
+          git pull --rebase
+          git push

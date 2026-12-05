@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300">
+  <style>
+    .ink{fill:#111111}
+    .shadow{fill:#111111}
+    @media (prefers-color-scheme: dark){ .shadow{fill:#FFFDF5} }
+    .big{font:900 68px 'Arial Black','Helvetica Neue',Arial,sans-serif;letter-spacing:-1px}
+    .tag{font:800 20px 'Courier New',Courier,monospace;letter-spacing:1px}
+    .small{font:700 15px 'Courier New',Courier,monospace;letter-spacing:1px}
+    .blink{animation:b 1s steps(1) infinite}
+    @keyframes b{50%{opacity:0}}
+    .pop{animation:p .6s cubic-bezier(.3,1.6,.6,1) both}
+    @keyframes p{from{transform:translate(0,-12px);opacity:0}to{transform:none;opacity:1}}
+  </style>
+
+  <!-- main card -->
+  <rect class="shadow" x="22" y="22" width="964" height="264"/>
+  <rect x="10" y="10" width="964" height="264" fill="#FFDE59" stroke="#111" stroke-width="5"/>
+
+  <!-- window bar -->
+  <rect x="10" y="10" width="964" height="42" fill="#111"/>
+  <circle cx="38" cy="31" r="8" fill="#FF8FAB" stroke="#FFFDF5" stroke-width="2"/>
+  <circle cx="64" cy="31" r="8" fill="#FFDE59" stroke="#FFFDF5" stroke-width="2"/>
+  <circle cx="90" cy="31" r="8" fill="#7BDFF2" stroke="#FFFDF5" stroke-width="2"/>
+  <text x="950" y="37" text-anchor="end" class="small" fill="#FFFDF5">~/hrithikd9 — README.md</text>
+
+  <!-- name -->
+  <text x="44" y="138" class="big ink">HRITHIK DEV NATH<tspan class="blink">_</tspan></text>
+
+  <!-- tags -->
+  <g class="pop">
+    <rect x="52" y="178" width="312" height="48" fill="#111"/>
+    <rect x="44" y="170" width="312" height="48" fill="#FF8FAB" stroke="#111" stroke-width="4"/>
+    <text x="200" y="201" text-anchor="middle" class="tag ink">COMPETITIVE PROGRAMMER</text>
+  </g>
+  <g class="pop" style="animation-delay:.15s">
+    <rect x="390" y="178" width="290" height="48" fill="#111"/>
+    <rect x="382" y="170" width="290" height="48" fill="#7BDFF2" stroke="#111" stroke-width="4"/>
+    <text x="527" y="201" text-anchor="middle" class="tag ink">FULL-STACK DEVELOPER</text>
+  </g>
+
+  <!-- sticker -->
+  <g transform="rotate(-8 850 190)" class="pop" style="animation-delay:.3s">
+    <rect x="768" y="160" width="176" height="70" fill="#111"/>
+    <rect x="760" y="152" width="176" height="70" fill="#FFFDF5" stroke="#111" stroke-width="4"/>
+    <text x="848" y="182" text-anchor="middle" class="small ink">★ OPEN TO ★</text>
+    <text x="848" y="206" text-anchor="middle" class="small ink">OPPORTUNITIES</text>
+  </g>
+
+  <text x="44" y="256" class="small ink">◆ BANGLADESH  //  LIFE RUNS ON CODE, AND SO DO I</text>
+</svg>
