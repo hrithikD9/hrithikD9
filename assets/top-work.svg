@@ -28,7 +28,7 @@
   <g class="ln" style="animation-delay:.15s">
     <rect x="45" y="117" width="97" height="34" fill="#111"/><rect x="40" y="112" width="97" height="34" fill="#FFDE59" stroke="#111" stroke-width="3"/><text x="88.5" y="134" text-anchor="middle" font-size="14" fill="#111">27 REPOS</text>
     <rect x="158" y="117" width="97" height="34" fill="#111"/><rect x="153" y="112" width="97" height="34" fill="#7BDFF2" stroke="#111" stroke-width="3"/><text x="201.5" y="134" text-anchor="middle" font-size="14" fill="#111">★ 1 STAR</text>
-    <rect x="271" y="117" width="132" height="34" fill="#111"/><rect x="266" y="112" width="132" height="34" fill="#FF8FAB" stroke="#111" stroke-width="3"/><text x="332" y="134" text-anchor="middle" font-size="14" fill="#111">17 FOLLOWERS</text>
+    <rect x="271" y="117" width="132" height="34" fill="#111"/><rect x="266" y="112" width="132" height="34" fill="#FF8FAB" stroke="#111" stroke-width="3"/><text x="332" y="134" text-anchor="middle" font-size="14" fill="#111">16 FOLLOWERS</text>
     <rect x="419" y="117" width="157" height="34" fill="#111"/><rect x="414" y="112" width="157" height="34" fill="#FFFDF5" stroke="#111" stroke-width="3"/><text x="492.5" y="134" text-anchor="middle" font-size="14" fill="#111">TOP: JAVASCRIPT</text>
   </g>
 
@@ -88,6 +88,6 @@
     <text x="924" y="570" text-anchor="end" font-size="13" fill="#5A5850">updated 2w ago</text>
   </g>
 
-  <text x="40" y="610" font-size="13" fill="#5A5850">synced 2026-12-09 09:27 UTC · auto-refreshes every 12h</text>
+  <text x="40" y="610" font-size="13" fill="#5A5850">synced 2026-12-10 02:20 UTC · auto-refreshes every 12h</text>
   <text x="924" y="610" text-anchor="end" font-size="17" fill="#111">➜ <tspan class="blink">█</tspan></text>
 </svg>
