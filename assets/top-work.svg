@@ -85,9 +85,9 @@
     <text x="122" y="567" font-size="14" fill="#8A877E">No description yet</text>
     <rect x="765" y="527" width="47" height="26" fill="#111"/><rect x="761" y="523" width="47" height="26" fill="#FFFDF5" stroke="#111" stroke-width="3"/><text x="784.5" y="541" text-anchor="middle" font-size="13" fill="#111">★ 0</text>
     <rect x="824" y="527" width="104" height="26" fill="#111"/><rect x="820" y="523" width="104" height="26" fill="#111" stroke="#111" stroke-width="3"/><text x="872" y="541" text-anchor="middle" font-size="13" fill="#7BDFF2">JavaScript</text>
-    <text x="924" y="570" text-anchor="end" font-size="13" fill="#5A5850">updated 2w ago</text>
+    <text x="924" y="570" text-anchor="end" font-size="13" fill="#5A5850">updated 3w ago</text>
   </g>
 
-  <text x="40" y="610" font-size="13" fill="#5A5850">synced 2026-12-13 03:53 UTC · auto-refreshes every 12h</text>
+  <text x="40" y="610" font-size="13" fill="#5A5850">synced 2026-12-14 03:09 UTC · auto-refreshes every 12h</text>
   <text x="924" y="610" text-anchor="end" font-size="17" fill="#111">➜ <tspan class="blink">█</tspan></text>
 </svg>
